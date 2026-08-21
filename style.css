@@ -1,0 +1,124 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #FFF8F0;
+    color: #2D1B12;
+}
+
+h1 {
+    color: #FF6B35;
+    text-align: center;
+    margin-top: 100px;
+}
+
+p {
+    text-align: center;
+    margin-top: 15px;
+    font-size: 18px;
+}
+/* Checkout and Login */
+.checkout-box {
+    max-width: 600px;
+    margin: 20px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+}
+
+.checkout-box input,
+.checkout-box select,
+.checkout-box textarea {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.checkout-box .cart-btn {
+    width: 100%;
+}
+
+.cart-total {
+    max-width: 600px;
+    margin: 30px auto;
+    padding: 25px;
+    background: white;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.cart-total h3 {
+    font-size: 24px;
+}
+
+.cart-total #totalPrice {
+    color: #FF6B35;
+}
+
+/* Cart Items */
+.cart-item {
+    max-width: 600px;
+    margin: 12px auto;
+    padding: 18px;
+    background: white;
+    border-radius: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 3px 10px rgba(0,0,0,0.06);
+}
+
+.cart-item button {
+    background: #2D1B12;
+    color: white;
+    border: none;
+    padding: 8px 14px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .hero {
+        padding: 40px 20px;
+    }
+
+    .hero h1 {
+        font-size: 38px;
+    }
+
+    .hero-food {
+        font-size: 100px;
+    }
+
+    .categories {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .food-container {
+        grid-template-columns: 1fr;
+    }
+
+    .cart-item {
+        margin: 10px 20px;
+    }
+
+    .checkout-box {
+        margin: 20px;
+        padding: 20px;
+    }
+
+    .offer {
+        margin: 20px;
+        padding: 35px 20px;
+    }
+}

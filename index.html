@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>FreshBite - Online Food Ordering</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">🍔 FreshBite</div>
+
+            <div class="nav-links">
+               <a href="#menu">Menu</a>
+<a href="#cart">🛒 Cart</a>
+<a href="#checkout">Checkout</a>
+<a href="#login">Login</a>
+<a href="#about">About</a>
+<a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-text">
+            <p class="small-title">WELCOME TO FRESHBITE</p>
+
+            <h1>Delicious Food<br>
+                <span>Delivered Fast!</span>
+            </h1>
+
+            <p>
+                Discover delicious meals from your favourite restaurants
+                and get them delivered straight to your doorstep.
+            </p>
+
+            <button>Order Now 🍕</button>
+        </div>
+
+        <div class="hero-food">
+            🍕
+        </div>
+    </section>
+    <!-- Categories -->
+    <section class="section">
+        <h2>Explore Categories</h2>
+        <p class="section-subtitle">What are you craving today?</p>
+
+        <div class="categories">
+
+            <div class="category">
+                <div class="category-icon">🍕</div>
+                <h3>Pizza</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">🍔</div>
+                <h3>Burgers</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">🍜</div>
+                <h3>Noodles</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">🍛</div>
+                <h3>Indian</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">🥗</div>
+                <h3>Healthy</h3>
+            </div>
+
+            <div class="category">
+                <div class="category-icon">🍰</div>
+                <h3>Desserts</h3>
+            </div>
+
+        </div>
+    </section>
+
+
+    
+            <!-- Restaurants & Food -->
+<section class="section popular" id="menu">
+    <h2>Popular Dishes</h2>
+    <p class="section-subtitle">Choose your favourite food</p>
+
+    <div class="food-container">
+
+        <div class="food-card">
+            <div class="food-image">🍕</div>
+            <h3>Cheese Pizza</h3>
+            <p>Classic cheesy pizza</p>
+            <strong>₹249</strong>
+            <button class="cart-btn"
+                onclick="addToCart('Cheese Pizza', 249)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-image">🍔</div>
+            <h3>Classic Burger</h3>
+            <p>Juicy crispy burger</p>
+            <strong>₹179</strong>
+            <button class="cart-btn"
+                onclick="addToCart('Classic Burger', 179)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-image">🍝</div>
+            <h3>Italian Pasta</h3>
+            <p>Creamy delicious pasta</p>
+            <strong>₹229</strong>
+            <button class="cart-btn"
+                onclick="addToCart('Italian Pasta', 229)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-image">🍛</div>
+            <h3>Chicken Biryani</h3>
+            <p>Authentic Indian biryani</p>
+            <strong>₹299</strong>
+            <button class="cart-btn"
+                onclick="addToCart('Chicken Biryani', 299)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-image">🌮</div>
+            <h3>Mexican Tacos</h3>
+            <p>Spicy and delicious tacos</p>
+            <strong>₹199</strong>
+            <button class="cart-btn"
+                onclick="addToCart('Mexican Tacos', 199)">
+                Add to Cart
+            </button>
+        </div>
+
+        <div class="food-card">
+            <div class="food-image">🍰</div>
+            <h3>Chocolate Cake</h3>
+            <p>Rich chocolate dessert</p>
+            <strong>₹149</strong>
+            <button class="cart-btn"
+                onclick="addToCart('Chocolate Cake', 149)">
+                Add to Cart
+            </button>
+        </div>
+
+    </div>
+</section>
+
+<!-- Cart -->
+<section class="section" id="cart">
+    <h2>🛒 Your Cart</h2>
+    <p class="section-subtitle">Review your selected items</p>
+
+    <div id="cartItems"></div>
+
+    <div class="cart-total">
+        <h3>Total: <span id="totalPrice">₹0</span></h3>
+
+        <button class="cart-btn" onclick="checkout()">
+            Place Order
+        </button>
+
+        <button class="cart-btn" onclick="clearCart()">
+            Clear Cart
+        </button>
+    </div>
+</section>
+<!-- Checkout -->
+<section class="section" id="checkout">
+    <h2>💳 Checkout</h2>
+    <p class="section-subtitle">Complete your order</p>
+
+    <div class="checkout-box">
+        <input type="text" id="customerName" placeholder="Full Name">
+        <input type="email" id="customerEmail" placeholder="Email Address">
+        <input type="text" id="customerAddress" placeholder="Delivery Address">
+        <input type="text" id="customerPhone" placeholder="Phone Number">
+
+        <select id="paymentMethod">
+            <option value="">Select Payment Method</option>
+            <option>Cash on Delivery</option>
+            <option>UPI</option>
+            <option>Credit/Debit Card</option>
+        </select>
+
+        <button class="cart-btn" onclick="placeOrder()">
+            Confirm Order 🍔
+        </button>
+    </div>
+</section>
+
+<!-- Login -->
+<section class="section" id="login">
+    <h2>🔐 Login / Register</h2>
+    <p class="section-subtitle">Welcome back to FreshBite</p>
+
+    <div class="checkout-box">
+        <input type="text" id="loginName" placeholder="Your Name">
+        <input type="email" id="loginEmail" placeholder="Email Address">
+        <input type="password" id="loginPassword" placeholder="Password">
+
+        <button class="cart-btn" onclick="loginUser()">
+            Login / Register
+        </button>
+    </div>
+</section>
+    <!-- Special Offer -->
+    <section class="offer">
+        <div>
+            <p>SPECIAL OFFER 🎉</p>
+            <h2>Get 20% OFF on your first order!</h2>
+            <p>Use coupon: <strong>FRESH20</strong></p>
+            <button>Order Now</button>
+        </div>
+    </section>
+<!-- About Us -->
+<section class="section" id="about">
+    <h2>About FreshBite</h2>
+    <p class="section-subtitle">
+        Fresh food, easy ordering and fast delivery.
+    </p>
+
+    <p style="text-align:center; max-width:700px; margin:auto; line-height:1.8;">
+        FreshBite is an online food ordering platform that helps customers
+        discover delicious food, order from their favourite restaurants
+        and enjoy convenient delivery at their doorstep.
+    </p>
+</section>
+
+<!-- Contact Us -->
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p class="section-subtitle">We would love to hear from you!</p>
+
+    <div class="checkout-box">
+        <input type="text" placeholder="Your Name">
+        <input type="email" placeholder="Your Email">
+        <textarea placeholder="Your Message"
+                  style="width:100%; min-height:120px; padding:15px;"></textarea>
+
+        <button class="cart-btn"
+                onclick="alert('Thank you! Your message has been sent 😊')">
+            Send Message
+        </button>
+    </div>
+</section>
+    <!-- Footer -->
+    <footer>
+        <h2>🍔 FreshBite</h2>
+        <p>Delicious food. Happy moments.</p>
+
+        <div class="footer-links">
+            <a href="#">About Us</a>
+            <a href="#">Contact</a>
+            <a href="#">Privacy</a>
+        </div>
+
+        <p class="copyright">
+            © 2026 FreshBite. All rights reserved.
+        </p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>
